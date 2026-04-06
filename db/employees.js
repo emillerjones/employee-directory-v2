@@ -13,3 +13,14 @@ const employees = [
 
 /* WARNING: this must remain the default export in order for the tests to work! */
 export default employees;
+
+
+export function addEmployee(name) {
+  // EMJ's idea
+  let newId = employees.length+1;
+  employees.push({
+    id: newId,
+    name: name
+  });
+  return employees[newId-1];
+}
